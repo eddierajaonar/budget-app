@@ -2,7 +2,7 @@ import {Tabs} from "expo-router";
 import {tabs} from "@/constants/data";
 import {View} from "react-native";
 import {Image} from "expo-image";
-import {useSafeAreaInsets, SafeAreaView} from "react-native-safe-area-context";
+import {useSafeAreaInsets} from "react-native-safe-area-context";
 import {colors, components} from "@/constants/theme";
 // eslint-disable-next-line import/no-named-as-default
 import clsx from "clsx";
@@ -22,7 +22,6 @@ const TabLayout = () => {
     };
 
     return (
-        <SafeAreaView>
             <Tabs screenOptions={{
                 headerShown: false,
                 tabBarShowLabel: false,
@@ -61,7 +60,6 @@ const TabLayout = () => {
                     ))
                 }
             </Tabs>
-        </SafeAreaView>
     )
 }
 

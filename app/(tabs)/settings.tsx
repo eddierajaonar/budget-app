@@ -1,10 +1,11 @@
-import { View, Text } from 'react-native'
+import { Text } from 'react-native'
 import React from 'react'
+import Screen from "@/components/screen";
 
 export default function settings() {
   return (
-    <View>
+    <Screen>
       <Text>settings</Text>
-    </View>
+    </Screen>
   )
 }

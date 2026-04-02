@@ -1,12 +1,13 @@
-import { Text, View } from 'react-native'
+import { Text } from 'react-native'
+import Screen from "@/components/screen";
 import React, { Component } from 'react'
 
 export default class insights extends Component {
   render() {
     return (
-      <View>
+      <Screen>
         <Text>insights</Text>
-      </View>
+      </Screen>
     )
   }
 }
